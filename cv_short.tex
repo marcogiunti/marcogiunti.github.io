@@ -1,0 +1,294 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[hmargin=2cm,vmargin=1.4cm,footskip=0.7cm]{geometry}
+\usepackage{longtable}
+\setlength{\LTleft}{0pt}\setlength{\LTpre}{0pt}\setlength{\LTpost}{0pt}
+\usepackage{amssymb,eurosym,xcolor,enumitem,titlesec,array,booktabs}
+\usepackage{url,hyperref}
+
+\definecolor{accent}{RGB}{30,60,120}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{-0.6ex}\textcolor{accent}{\rule{\linewidth}{0.6pt}}]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.8ex}{0.8ex}
+\titlespacing*{\subsection}{0pt}{1.3ex}{0.5ex}
+\setlist{nosep,leftmargin=*}
+\setlist[description]{nosep,leftmargin=0pt,font=\normalfont\bfseries}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5ex}
+\pagestyle{plain}
+
+\newcommand{\entry}[2]{\textbf{#1} \hfill #2\par}
+\newcommand{\rank}[1]{{\unskip\nobreak\hfil\penalty50\hskip2em\hbox{}\nobreak\hfill\mbox{\textsc{#1}}\parfillskip=0pt\par}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries Marco Giunti}\\[0.8ex]
+  {\large Curriculum Vitae}\\[1ex]
+  Universidade do Algarve, Campus de Gambelas, Edifício I, 8005-139 Faro, Portugal\\
+  mgiunti@ualg.pt \quad$\cdot$\quad
+  \url{https://marcogiunti.github.io/}
+\end{center}
+
+\section{Synopsis}
+I am an Assistant Professor at the University of Algarve, working on programming languages
+and formal verification, with previous research positions at the University of Oxford,
+NOVA School of Science and Technology, École Polytechnique, and other institutions in Europe.
+My research combines the theory of concurrent and object-oriented programs
+(session types, typestates, the pi calculus) with mechanised proofs in Rocq and automated
+deductive verification in Why3.
+Recent results include papers at FORTE'26, ESOP'25, ECOOP'24, OOPSLA'23, ECOOP'23, SAC'23 and SCP'22,
+together with Rocq and Why3 proof artefacts.
+I co-chair the Programming Languages Track of ACM SAC (2024--2027), edit the Conference Reports column of the ACM \emph{SIGLOG News}, serve on programme and artifact evaluation
+committees of POPL, PLDI, ICFP and ECOOP, and co-supervise a PhD student at NOVA University of Lisbon.
+
+\section{Personal details}
+
+\subsection{Bibliometric profiles}
+\begin{description}
+    \item[ORCID] 0000-0002-7582-0308 \\ See: \url{https://orcid.org/0000-0002-7582-0308}
+    \item[Scopus] 13105720900 \\
+          See: \url{https://www.scopus.com/authid/detail.uri?authorId=13105720900}
+    \item[Google Scholar] xdrpRlcAAAAJ \\
+          See: \url{https://scholar.google.com/citations?user=xdrpRlcAAAAJ}
+    \item[Web of Science ResearcherID] KIH-6588-2024 \\
+          See: \url{https://www.webofscience.com/wos/author/record/KIH-6588-2024}
+    \item[Ciência ID] 8B18-7832-4109 \\
+          See: \url{https://www.cienciavitae.pt/8B18-7832-4109}
+\end{description}
+
+\subsection{Education}
+\begin{description}
+  \item[PhD in Computer Science,] Ca' Foscari University of Venice, Italy, 2007
+  \item[Laurea in Computer Science (pre-Bologna, BSc+MSc),] Ca' Foscari University of Venice, Italy, 2002
+\end{description}
+
+\subsection{Association membership}
+ACM (2024--Present); Wolfson College Common Room, Oxford (2024--2025).
+
+\subsection{Present and past positions}
+\begin{longtable}{@{}p{0.3\linewidth}p{0.38\linewidth}p{0.25\linewidth}@{}}
+\textbf{Assistant Professor} & University of Algarve, PT & Sep 2025 -- Present \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages, Software Engineering}\\
+\textbf{Research Associate} & University of Oxford, UK & Jan 2024 -- Aug 2025 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages (Multiparty session types)}\\
+\textbf{Research Associate} & Teesside University, UK & Feb 2023 -- Sep 2023 \\
+\multicolumn{3}{@{}l}{\quad\small Computer Security (Language-based security)}\\
+\textbf{Research Associate} & University of Beira Interior, PT & Mar 2022 -- Jan 2023 \\
+\multicolumn{3}{@{}l}{\quad\small Blockchain (Consensus algorithms)}\\
+\textbf{Research Associate} & NOVA School of Sci.\ and Tech., PT & Mar 2019 -- Feb 2022 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages, Distributed Systems (Distributed concurrency control)}\\
+\textbf{Research Associate} & University of Beira Interior, PT & Oct 2018 -- Feb 2019 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages (OCaml, Why3)}\\
+\textbf{Invited Lecturer} & University of Lisbon, PT & Sep 2016 -- Aug 2018 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages, Theory of Computation}\\
+\textbf{Invited Lecturer} & University of Beira Interior, PT & Sep 2014 -- Aug 2016 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages, Computational Logic, Theory of Computation}\\
+\textbf{Invited Lecturer} & Autónoma University of Lisbon, PT & Sep 2015 -- Aug 2016 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages}\\
+\textbf{Research Associate} & University of Porto, PT & Mar 2014 -- Aug 2014 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages, Sensor Networks}\\
+\textbf{Research Associate} & NOVA School of Sci.\ and Tech., PT & Aug 2012 -- Feb 2014 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages (Behavioural types)}\\
+\textbf{Research Associate} & École Polytechnique, FR & Feb 2011 -- Jan 2012 \\
+\multicolumn{3}{@{}l}{\quad\small Computer Security (Language-based security)}\\
+\textbf{Research Associate} & IUAV University, IT & Apr 2009 -- Sep 2010 \\
+\multicolumn{3}{@{}l}{\quad\small Databases and Web Services (Geographical Information Systems)}\\
+\textbf{Research Associate} & University of Lisbon, PT & Apr 2008 -- Mar 2009 \\
+\multicolumn{3}{@{}l}{\quad\small Programming Languages (Session types)}
+\end{longtable}
+
+\subsection{Research interests}
+Automated deductive verification (Why3, Cameleer, GOSPEL);
+interactive theorem proving (Rocq);
+analysis of concurrent programs (linear, session and multiparty session types);
+analysis of object-oriented programs (typestates);
+distributed systems (concurrency control, replication, consensus, smart contracts);
+mobile systems (pi calculus, bisimulation, type systems);
+computer security (symbolic cryptography, secrecy, information flow);
+the Go programming language.
+
+\section{Scientific production}
+Conference ranks follow CORE2023 (ND: not listed); journal quartiles follow Scimago.
+Authors are listed in alphabetical order, except for papers co-authored with my PhD student João Mota,
+where the student appears first.
+
+\subsection{Peer-reviewed publications}
+\begin{enumerate}[label={[\arabic*]}]
+\item \emph{Soundness of Typed Transitions in the Linear Pi Calculus.} FORTE 2026, LNCS.
+  With A.~Francalanza, A.~Ravara. \rank{Rank C}
+\item \emph{Type Congruence, Duality and Iso-Recursive Binary Session Types.}
+  Essays Dedicated to Prof.\ Gul Agha, LNCS, 2026. With N.~Yoshida. \rank{ND}
+\item \emph{Iso-Recursive Multiparty Sessions and their Automated Verification.} ESOP 2025, LNCS.
+  With N.~Yoshida. \rank{Rank A}
+\item \emph{Behavioral up/down casting for statically typed languages.} ECOOP 2024, LIPIcs.
+  With L.~Bacchiani, M.~Bravetti, J.~Mota, A.~Ravara. \rank{Rank A}
+\item \emph{AtomiS: Data-centric synchronization made practical.} OOPSLA 2023, PACMPL.
+  With J.~Cederquist, A.~Matos, J.~Matos, H.~Paulino, A.~Ravara. \rank{Rank A}
+\item \emph{On using VeriFast, VerCors, Plural, and KeY to check object usage.} ECOOP 2023, LIPIcs.
+  With J.~Mota, A.~Ravara. \rank{Rank A}
+\item \emph{Anticipation of Method Execution in Mixed Consistency Systems.} ACM SAC 2023.
+  With H.~Paulino, A.~Ravara. \rank{Rank B}
+\item \emph{A Java typestate checker supporting inheritance.} Science of Computer Programming 221 (2022).
+  With L.~Bacchiani, M.~Bravetti, J.~Mota, A.~Ravara. \rank{Q3}
+\item \emph{Java Typestate Checker.} COORDINATION 2021, LNCS. With J.~Mota, A.~Ravara. \rank{Rank C}
+\item \emph{GoPi: Compiling Linear and Static Channels in Go.} COORDINATION 2020, LNCS. \rank{Rank C}
+\item \emph{Linearity, session types and the Pi calculus.} Mathematical Structures in Computer Science 26(2) (2016).
+  With V.~Vasconcelos. \rank{Q3}
+\item \emph{Unlocking Blocked Communicating Processes.} WWV 2015, EPTCS.
+  With A.~Francalanza, A.~Ravara. \rank{ND}
+\item \emph{Static Semantics of Secret Channel Abstractions.} NORDSEC 2014, LNCS. \rank{Rank C}
+\item \emph{Towards Static Deadlock Resolution in the pi-calculus.} TGC 2013, LNCS. With A.~Ravara. \rank{ND}
+\item \emph{Algorithmic type checking for a pi-calculus with name matching and session types.}
+  Journal of Logic and Algebraic Programming 82(8) (2013). \rank{Q2}
+\item \emph{Hide and New in the pi-calculus.} EXPRESS/SOS 2012, EPTCS.
+  With C.~Palamidessi, F.~D.~Valencia. \rank{ND}
+\item \emph{A type checking algorithm for qualified session types.} WWV 2011, EPTCS. \rank{ND}
+\item \emph{A Linear Account of Session Types in the Pi Calculus.} CONCUR 2010, LNCS.
+  With V.~Vasconcelos. \rank{Rank A}
+\item \emph{Secure implementations of typed channel abstractions.} POPL 2007.
+  With M.~Bugliesi. \rank{Rank A$^*$}
+\item \emph{Typed Processes in Untyped Contexts.} TGC 2005, LNCS. With M.~Bugliesi. \rank{ND}
+\end{enumerate}
+
+\subsection{Peer-reviewed communications}
+\begin{enumerate}[label={[\arabic*]},resume]
+\item \emph{Type Congruence, Duality and Iso-Recursive Binary Session Types.} PLACES 2025. With N.~Yoshida.
+\item \emph{Lupin COPES with blockchain consensus.} INForum 2024.
+  With A.~Ravara, F.~C.~Santos, L.~Santos, S.~Melo de Sousa.
+\item \emph{Behavioural up/down casting for statically typed languages.} 30 Years of Session Types (ST30) 2023.
+  With L.~Bacchiani, M.~Bravetti, J.~Mota, A.~Ravara.
+\item \emph{Type qualifier inference and code synthesis for a better data-centric synchronisation experience.}
+  ICE 2023. With J.~Cederquist, A.~Matos, J.~Matos, H.~Paulino, A.~Ravara.
+\item \emph{Compiling linear and static channels in Go.} INForum 2019.
+\item \emph{Pointing to Private Names.} Developments in Computational Models 2018. With A.~Francalanza, A.~Ravara.
+\item \emph{Session-based type discipline for pi calculus with matching.} PLACES 2009.
+  With K.~Honda, V.~Vasconcelos, N.~Yoshida.
+\item \emph{Preventing intrusions through non-interference.} IEEE MCIS 2006.
+\item \emph{Security properties for intrusion detection.} NORDSEC 2004.
+\end{enumerate}
+
+\subsection{Technical reports (R), software artefacts (A), and repositories (S)}
+\begin{enumerate}[label={[\arabic*]},resume]
+\item \emph{Iso-Recursive Multiparty Sessions and their Automated Verification} (A, Why3/Rocq, 2025). With N.~Yoshida.
+\item \emph{Iso-Recursive Session Types: binary and multiparty} (S, 2025).
+\item \emph{Iso-Recursive Multiparty Sessions and their Automated Verification -- Technical Report} (R, 2025). With N.~Yoshida.
+\item \emph{Java Typestate Checker} (S, 2024). JaTyC team: L.~Bacchiani, M.~Bravetti, M.~Giunti, J.~Mota, A.~Ravara.
+\item \emph{A Mechanisation for a Typed Semantics of the Linear Pi-Calculus} (A, Rocq, 2024). With A.~Francalanza, A.~Ravara.
+\item \emph{Sound Atomicity Inference for Data-Centric Synchronization} (R, 2023).
+  With J.~Cederquist, A.~Matos, J.~Matos, H.~Paulino, A.~Ravara.
+\item \emph{Quantified Information Flow Control in Cloud Computing Systems} (internal R, 2023). With C.~Mu.
+\item \emph{Anticipation of Method Execution in Mixed Consistency Systems -- Technical Report} (R, 2022).
+  With H.~Paulino, A.~Ravara.
+\item \emph{On using VeriFast, VerCors, Plural, and KeY to check object usage} (R, 2022). With J.~Mota, A.~Ravara.
+\item \emph{AtomiS: data-centric concurrency control made simple} (A, Rocq, 18\,kloc, 2022).
+  With J.~Cederquist, A.~Matos, J.~Matos, H.~Paulino, A.~Ravara.
+\item \emph{The GoPi compiler} (S, 2019).
+\item \emph{A mechanized proof of correctness of the Horn algorithm} (R, 2019).
+\item \emph{Rewinding functions through CPS} (R, 2019).
+\item \emph{Type safety without subject reduction for session types} (R, 2010).
+  With K.~Honda, V.~Vasconcelos, N.~Yoshida.
+\item \emph{Secure implementations of typed channel abstractions}. PhD Thesis, Ca' Foscari University of Venice, 2007.
+\end{enumerate}
+
+\section{Scientific projects}
+
+\subsection{Coordination}
+\textbf{Co-Principal Investigator} of \emph{Smart Types and Smart Virtual Machines for Validated Smart Contracts},
+funded by the Foundation for Science and Technology (FCT), Portugal, 2023--2025 (50,000\,\euro).
+Results: a benchmark of smart contracts and a survey of smart-contract languages;
+a new version of Featherweight Solidity with multiple inheritance and verification via
+Cubicle and Liquid Haskell; a verified core of the Ethereum VM guaranteeing safe termination.
+Outcomes include MSc theses, presentations at DLT 2024 and FORTE 2025, and public prototypes on GitHub.
+
+\subsection{Participation in national and international projects}
+\begin{itemize}
+\item \emph{Deductive Techniques for the Verification of Distributed Systems and Protocols} (FCT 2024.15569.PEX), 10 researchers, 2026--Present
+\item \emph{Trustworthy and Resilient Decentralised Intelligence for Edge Systems}, EU Horizon, 7.5M\,\euro, 2024--2025
+\item \emph{European Research Network on Formal Proofs}, COST Action, 578 researchers in 47 countries, 2021--2025
+\item \emph{Protocols, Observabilities and Session Types}, EPSRC, UK, \pounds1,243,069, 2024
+\item \emph{Quantified Information Flow Control in Cloud Computing Systems}, Defence Science and Technology Laboratory, UK, \pounds135,937, 2023
+\item \emph{Behavioural Application Program Interfaces}, EU Framework Programme, 742,500\,\euro, 2018--2023
+\item \emph{Consensus Protocols Evaluation and Simulation}, CoEnzyme, 50,000\,\euro, 2020--2022
+\item \emph{Distributed Data-Centric Concurrency Control}, FCT, Portugal, 201,000\,\euro, 2019--2022
+\item \emph{Provers for Sessions}, Inria Sophia Antipolis -- Méditerranée, France, 2019--2020
+\item \emph{European Research Network on Types for Programming and Verification}, COST Action, 28 countries, 2016--2020
+\item \emph{Functional Approach Teaching Portuguese Courses}, Tezos Foundation, 2018--2019
+\item \emph{Behavioural Types for Reliable Large-Scale Software Systems}, COST Action, 23 countries, 2012--2016
+\item \emph{Languages and Tools for Critical Real-time Systems}, North Portugal Regional Programme, 437,500\,\euro, 2014
+\item \emph{Liveness, Statically: Behavioural Types for Statically Checking Liveness Properties}, FCT, Portugal, 2012--2014
+\item \emph{Concurrency, Mobility and Transactions}, Inria Saclay, France, 2010--2011
+\item \emph{Software Engineering for Service-Oriented Overlay Computers}, EC FP6, 8,158,000\,\euro, 2008--2009
+\item \emph{Models and Types for Security in Mobile Distributed Systems}, EC FP5, 2005--2007
+\end{itemize}
+
+\section{Service to the scientific community}
+
+\subsection{Editorial activities}
+Editor of the Conference Reports column of \emph{SIGLOG News}, bulletin of the ACM Special Interest Group on Logic and Computation.
+
+\subsection{Organisation of events}
+Co-chair of the Programming Languages Track of the ACM Symposium on Applied Computing (SAC):
+2027 (Gwangju, South Korea), 2026 (Thessaloniki, Greece), 2025 (Catania, Italy), 2024 (Ávila, Spain).
+
+\subsection{Conference committees}
+\begin{description}
+\item[2027] POPL (A$^*$), FormaliSE Artifact Evaluation Committees
+\item[2026] ECOOP (A) Programme Committee; PLDI (A$^*$) Artifact Evaluation and Student Research Competition Committees; POPL (A$^*$) Artifact Evaluation Committee
+\item[2025] ICFP (A), ECOOP (A), PLDI (A$^*$), COORDINATION (B) Artifact Evaluation Committees
+\item[2024] POPL (A$^*$), ICFP (A) Artifact Evaluation Committees
+\item[2023] COORDINATION (B) Artifact Evaluation Committee
+\end{description}
+
+\subsection{Reviewing}
+Twenty years of peer reviewing. Recent:
+OOPSLA 2025, Gul Agha's Festschrift (2025), Software and Systems Modeling (2024),
+Science of Computer Programming (2024), LICS 2024, \emph{The Practice of Formal Methods -- Essays in Honour of Cliff Jones} (2024),
+PPDP 2023.
+Earlier: LICS, CONCUR, FoSSaCS, ICALP, ESOP, TGC, PPDP, Mathematical Structures in Computer Science,
+and the books \emph{Behavioural Types: from Theory to Tools} and \emph{Reversible Computation: Extending Horizons of Computing}.
+
+\subsection{Assessment of research vacancies and grants}
+University of Oxford: Research Associate (vacancy 174333) and Senior Research Associate (vacancies 173097, 173098), 2024.
+NOVA LINCS research grants (BI): 2022.09138.PTDC (2024), UIDB/04516/2020/TRA/BIL/16 (2021).
+
+\subsection{Invited talks}
+\begin{itemize}
+\item \emph{Iso-Recursive Multiparty Sessions and their Automated Verification.} NOVA LINCS Seminars, Caparica, Portugal, 2025
+\item \emph{Theory and practice of software analysis.} Instituto Gulbenkian de Ciência, Lisbon, Portugal, 2015
+\item \emph{Programming secrecy in untrusted networks.} École normale supérieure de Cachan, France, 2012
+\item \emph{A Linear Type System for the Pi Calculus.} Behavioural Types Workshop, Caparica, Portugal, 2011
+\item \emph{A Linear Account of Session Types in the Pi Calculus.} INRIA Grenoble Alpes, France, 2010
+\end{itemize}
+
+\subsection{Jury service}
+MSc in Mathematics and Foundations of Computer Science, University of Oxford (2024);
+Integrated MSc in Computer Science and Engineering, NOVA University of Lisbon (2022);
+MSc in Computer Science and Engineering, NOVA University of Lisbon (2016);
+MSc in Computer Science and Engineering, University of Lisbon (2014).
+
+\subsection{Awards and competitive grants}
+\begin{itemize}
+\item 3rd Place, INNCYBER Innovation Hub Call for Projects, Lisbon, 2023 (Java Typestate Checker; with L.~Bacchiani, M.~Bravetti, J.~Mota, A.~Ravara)
+\item ERCIM Marie Curie ESR Fellowship, École Polytechnique \& INRIA Palaiseau, France, 2011
+\item PhD Grant, Italian Ministry of University and Research, Ca' Foscari University of Venice, 2004
+\end{itemize}
+
+\section{Supervision}
+\begin{itemize}
+\item \textbf{PhD}: João Mota, NOVA University of Lisbon, 2022--Present (co-supervised with A.~Ravara).
+  Thesis: \emph{Coping with Linearity and Asynchronous Programming in a Concurrent Separation Logic Framework}.
+  Theory of typestates and subtyping, with Rocq mechanisation; outcomes include COORDINATION 2021, ECOOP 2023,
+  ECOOP 2024, and SCP 2022. PhD plan evaluated as \emph{Excellent}.
+\item \textbf{MSc} (and third-year projects):
+  F.~Conceição Santos, \emph{A formal semantics of the LUPIN language}, UAlg, ongoing;
+  S.~Ong, \emph{Compiling Multiparty Session Processes in Go} (MSc), Oxford, 2025;
+  B.~Carter, \emph{Compiling Multiparty Session Processes in Go} (Part B), Oxford, 2025;
+  L.~Mendes dos Santos and F.~Conceição Santos, \emph{A DSL for rapid prototyping of consensus algorithms} (theory and implementation), UBI, 2024;
+  M.~Cerdeira Alves, \emph{A Framework for Specification and Simulation of Consensus Protocols}, NOVA, 2022;
+  J.~Mota, \emph{Coping with the reality: adding crucial features to a typestate-oriented language}, NOVA, 2021.
+\end{itemize}
+
+\end{document}
